@@ -24,6 +24,7 @@ app.get("/api/health", (req, res) => {
 });
 
 connectDB();
+// no use of await connectDB
 
 app.use("/api/novels", novelRouter);
 app.use("/api", reviewRouter);
