@@ -25,6 +25,7 @@ const ALL_EXCLUDE_TAGS = [
    STATE
 ═══════════════════════════════════════ */
 const state = {
+  // state.genre gets used a lot but it is not declared here as genre: ''
   search:      '',
   includeTags: new Set(),
   excludeTags: new Set(),
